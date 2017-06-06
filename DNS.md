@@ -36,7 +36,10 @@ On édite le fichier:
 Et enfin pour finir on créer un fichier de zone correspondant à notre domaine.
 Fichier de zone: db.wt9.ephec-ti.be
 
-`;
+
+
+
+";
 ;
 
 $TTL 604800     
@@ -55,9 +58,5 @@ ns1             IN      A       151.80.119.133
 ns2		IN	A	151.80.119.133
 web             IN      A       151.80.119.133
 www             IN      CNAME	web
-`
-
-
-
-
+"
 
