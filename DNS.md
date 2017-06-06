@@ -16,11 +16,14 @@ Une fois dans mon container je peux accéder au fichier de configuration de Bind
 
 Je modifie 2 fichier de config : 
 - named.conf.options
-Je déclare ma zone : `zone "wt9.ephec-ti.be" {
+
+Je déclare ma zone : 
+
+`zone "wt9.ephec-ti.be" {
 	type master;
 	file "/etc/bind/db.wt9.ephec-ti.be";
-};
-`
+};`
+
 - named.conf.local
 
 
