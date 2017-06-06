@@ -15,7 +15,7 @@ Le container est maintenant créé. Pour "rentrer" dans mon container j'utilise 
 Une fois dans mon container je peux accéder au fichier de configuration de Bind. 
 
 Je modifie 2 fichier de config : 
-- named.conf.options
+- named.conf.local
 
 Je déclare ma zone : 
 
@@ -24,7 +24,15 @@ Je déclare ma zone :
 	file "/etc/bind/db.wt9.ephec-ti.be";
 };`
 
-- named.conf.local
+- named.conf.options
+
+On édite le fichier:
+
+ ` forwarders {
+		8.8.4.4;
+	 };
+`
+
 
 
 
