@@ -3,3 +3,21 @@ J'ai utilisé l'image Docker de l'un de mes partenaires, Christophe.
 Dans mon terminal je commence par installer l'image grâce à la commande suivante: 
 
 `docker pull superkumkum/docker-bind`
+
+Pour lancé l'image et monter les volumes j'utilise la commande suivante:
+
+`docker run -d --name bind --publish 53:53/udp --publish 53:53/tcp --volume /srv/docker/bind:/data superkumkum/docker-bind`
+
+Le container est maintenant créé. Pour "rentrer" dans mon container j'utilise la commande suivante: 
+
+`docker exec -ti bind bash`
+
+Une fois dans mon container je peux accéder au fichier de configuration de Bind. 
+
+Je modifie 2 fichier de config : 
+- named.conf.options
+- named.conf.local
+
+
+
+
