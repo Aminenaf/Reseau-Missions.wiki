@@ -1,1 +1,3 @@
-docker pull dougbtv/asterix:14
+J'installe l'image 
+
+docker pull dougbtv/asterisk14
