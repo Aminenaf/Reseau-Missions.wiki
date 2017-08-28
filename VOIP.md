@@ -1,0 +1,1 @@
+docker pull dougbtv/asterix:14
